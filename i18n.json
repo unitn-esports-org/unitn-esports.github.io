@@ -39,7 +39,13 @@
         "h3": "Burger Fucktory Yu-Gi-Oh! Cup",
         "date": "Dates are published for each stage separately, check our social channels to stay updated.",
         "participants": "Student community and anyone interested.",
-        "description": "Sponsored Yu-Gi-Oh! tournament in stages held in the <a href=\"https://www.burgerfucktory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">Burger Fucktory</a> restaurant, played with physical cards."
+        "description": "Sponsored Yu-Gi-Oh! tournament in stages held in the <a href=\"https://www.burgerfcktory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">Burger Fucktory</a> restaurant, played with physical cards."
+      },
+      "bf-lol-watch-party": {
+        "h3": "League of Legends Worlds '26 Watch Party",
+        "date": "14/11/2026",
+        "participants": "Student community and anyone interested.",
+        "description": "Watch party for the 2026 League of Legends World Championship hosted at <a href=\"https://burgerfcktory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">Burger Fucktory</a>."
       },
       "gsport-league": {
         "h3": "<a href=\"https://e4sczech.cz/en/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">GSport League</a>",
@@ -176,7 +182,13 @@
         "h3": "Burger Fucktory Yu-Gi-Oh! Cup",
         "date": "Date vengono pubblicate per ogni tappa separatamente, controlla i nostri canali social per rimanere aggiornato.",
         "participants": "Comunità studentesca e chiunque sia interessato.",
-        "description": "Torneo sponsorizzato di Yu-Gi-Oh! a tappe tenuto presso il ristorante <a href=\"https://www.burgerfucktory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">Burger Fucktory</a> a Trento, giocato con mazzi fisici."
+        "description": "Torneo sponsorizzato di Yu-Gi-Oh! a tappe tenuto presso il ristorante <a href=\"https://www.burgerfcktory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">Burger Fucktory</a> a Trento, giocato con mazzi fisici."
+      },
+      "bf-lol-watch-party": {
+        "h3": "Watch party dei Worlds 2026 di League of Legends",
+        "date": "14/112026",
+        "participants": "Comunità studentesca e chiunque sia interessato.",
+        "description": "Watch party del campionato mondiale 2026 di League of Legends organizzato presso <a href=\"https://www.burgerfcktory.com/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">Burger Fucktory</a>."
       },
       "gsport-league": {
         "h3": "<a href=\"https://e4sczech.cz/en/\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"text-decoration:underline; color:inherit;\">GSport League</a>",
